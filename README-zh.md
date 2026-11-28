@@ -15,7 +15,7 @@
 [actions-url]: https://github.com/bytedance/monoio/actions
 [codecov-badge]: https://codecov.io/gh/bytedance/monoio/branch/master/graph/badge.svg?token=3MSAMJ6X3E
 [codecov-url]: https://codecov.io/gh/bytedance/monoio
-[en-readme-url]: README.md
+[en-readme-url]: monoio/README.md
 
 ## 设计目标
 作为一个基于 io_uring/epoll/kqueue 的 Runtime，Monoio 目标是在兼顾平台兼容性的情况下，做最高效、性能最优的 thread-per-core Rust Runtime。
